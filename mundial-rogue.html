@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad / Privacy Policy — Mundial Rogue</title>
+  <style>
+    :root {
+      --bg: #0a1d12;
+      --card: #111e26;
+      --border: #eab838;
+      --text: #f6f4e8;
+      --muted: #b2c4ce;
+      --accent: #2fc262;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 3px solid var(--border);
+      padding: 24px;
+    }
+    h1 { color: #ffe46b; margin-top: 0; font-size: 1.5rem; }
+    h2 { color: var(--accent); font-size: 1.1rem; margin-top: 1.6rem; }
+    p, li { color: var(--muted); font-size: 0.95rem; }
+    a { color: #ffe46b; }
+    .lang-bar { display: flex; gap: 10px; margin-bottom: 18px; }
+    button {
+      background: #1a2d38;
+      color: var(--text);
+      border: 2px solid var(--border);
+      padding: 8px 14px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button.active { background: var(--border); color: #070c09; }
+    .hidden { display: none; }
+    .meta { font-size: 0.85rem; color: #78909e; margin-bottom: 16px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-bar">
+      <button id="btn-es" class="active" onclick="setLang('es')">Español</button>
+      <button id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <section id="sec-es">
+      <h1>Política de Privacidad — Mundial Rogue</h1>
+      <div class="meta">Última actualización: Diciembre 2026 · Paquete: com.cristianalvarez.mundialrogue</div>
+      <p><strong>Mundial Rogue</strong> es un juego gratuito para un jugador desarrollado por Cristian Alvarez que funciona completamente sin conexión a Internet.</p>
+
+      <h2>1. Datos que recopilamos</h2>
+      <p><strong>No recopilamos, almacenamos ni compartimos ningún dato personal.</strong> La aplicación no solicita permisos de red (`INTERNET`), ubicación, cámara, contactos ni identificadores publicitarios.</p>
+
+      <h2>2. Almacenamiento local</h2>
+      <p>El progreso de tu Mundial en curso, las estadísticas de tu Sala de Trofeos y tus preferencias de sonido y vibración se guardan únicamente de forma local en tu dispositivo mediante <code>SharedPreferences</code> de Android. Podés borrar estos datos en cualquier momento desinstalando la app o limpiando su almacenamiento en los ajustes de Android.</p>
+
+      <h2>3. Servicios de terceros y anuncios</h2>
+      <p>Mundial Rogue no contiene anuncios, compras integradas ni SDKs de analítica o seguimiento de terceros.</p>
+
+      <h2>4. Privacidad infantil</h2>
+      <p>Al no recopilar ningún dato personal ni conectarse a servidores externos, la aplicación es apta para todo público y no recolecta información de menores.</p>
+
+      <h2>5. Contacto</h2>
+      <p>Si tenés preguntas sobre esta política de privacidad, podés escribir a: <a href="mailto:cristianaalvarez@gmail.com">cristianaalvarez@gmail.com</a>.</p>
+    </section>
+
+    <section id="sec-en" class="hidden">
+      <h1>Privacy Policy — Mundial Rogue</h1>
+      <div class="meta">Last updated: December 2026 · Package: com.cristianalvarez.mundialrogue</div>
+      <p><strong>Mundial Rogue</strong> is a free single-player Android game developed by Cristian Alvarez that runs completely offline.</p>
+
+      <h2>1. Data Collection</h2>
+      <p><strong>We do not collect, store, or share any personal data.</strong> The app does not request internet access (`INTERNET`), location, camera, contacts, or advertising IDs.</p>
+
+      <h2>2. Local Storage</h2>
+      <p>Your active tournament progress, Trophy Room records, and sound/haptics preferences are stored exclusively on your device using Android <code>SharedPreferences</code>. You can erase this data at any time by clearing app storage or uninstalling the app.</p>
+
+      <h2>3. Third-Party Services &amp; Ads</h2>
+      <p>Mundial Rogue contains no ads, no in-app purchases, and no third-party analytics or tracking SDKs.</p>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Because no personal information is collected or transmitted, the game is safe for all ages and does not collect data from children.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this privacy policy, contact: <a href="mailto:cristianaalvarez@gmail.com">cristianaalvarez@gmail.com</a>.</p>
+    </section>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-es').classList.toggle('hidden', lang !== 'es');
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>

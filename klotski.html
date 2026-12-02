@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klotski — Política de Privacidad / Privacy Policy</title>
+  <meta name="description" content="Política de Privacidad y Privacy Policy de Klotski (com.cristianalvarez.klotski) por Cristian Alvarez. 100% sin conexión, sin anuncios y sin recopilación de datos." />
+  <style>
+    :root {
+      --walnut-deep: #1a120e;
+      --walnut-base: #231914;
+      --walnut-surface: #2b1f19;
+      --walnut-elevated: #36271f;
+      --walnut-border: #523c2f;
+      --board-cavity: #140e0a;
+      --brass-gold: #d8a84e;
+      --brass-light: #f3d283;
+      --brass-dark: #996f24;
+      --target-red-top: #d94738;
+      --target-red-bottom: #871b19;
+      --cedar: #bc7938;
+      --teal: #42706e;
+      --birch: #c79e6b;
+      --parchment: #f5ece1;
+      --warm-sand: #cbbba9;
+      --muted-wood: #917d6c;
+      --facil-accent: #72c483;
+      --facil-bg: #1f3826;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at top center, rgba(216, 168, 78, 0.08), transparent 45%),
+        linear-gradient(180deg, var(--walnut-base) 0%, var(--walnut-deep) 100%);
+      color: var(--parchment);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+
+    header.hero {
+      background: linear-gradient(180deg, var(--walnut-elevated) 0%, var(--walnut-surface) 100%);
+      border: 1px solid var(--walnut-border);
+      border-radius: 20px;
+      padding: 28px 28px 24px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+      margin-bottom: 24px;
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    /* Mini Klotski wooden board emblem */
+    .emblem {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+      background: var(--board-cavity);
+      border: 2px solid var(--brass-dark);
+      padding: 6px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      grid-template-rows: repeat(3, 1fr);
+      gap: 3px;
+      flex-shrink: 0;
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.65);
+    }
+
+    .tile {
+      border-radius: 3px;
+    }
+
+    .tile-red {
+      grid-column: 1 / 3;
+      grid-row: 1 / 3;
+      background: linear-gradient(180deg, var(--target-red-top), var(--target-red-bottom));
+      box-shadow: inset 0 1px 0 rgba(244, 133, 118, 0.55);
+    }
+
+    .tile-cedar {
+      grid-column: 3 / 4;
+      grid-row: 1 / 3;
+      background: var(--cedar);
+    }
+
+    .tile-teal {
+      grid-column: 1 / 3;
+      grid-row: 3 / 4;
+      background: var(--teal);
+    }
+
+    .tile-birch {
+      grid-column: 3 / 4;
+      grid-row: 3 / 4;
+      background: var(--birch);
+    }
+
+    .brand-title {
+      margin: 0;
+      font-size: 1.55rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--parchment);
+    }
+
+    .brand-sub {
+      margin: 2px 0 0;
+      font-size: 0.9rem;
+      color: var(--warm-sand);
+    }
+
+    .brand-sub code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.84rem;
+      color: var(--brass-light);
+      background: var(--board-cavity);
+      padding: 2px 7px;
+      border-radius: 6px;
+      border: 1px solid rgba(216, 168, 78, 0.28);
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--board-cavity);
+      border: 1px solid var(--walnut-border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--warm-sand);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--parchment);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: linear-gradient(180deg, var(--brass-gold), var(--brass-dark));
+      color: var(--walnut-deep);
+    }
+
+    .summary-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(82, 60, 47, 0.7);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--facil-bg);
+      color: var(--facil-accent);
+      border: 1px solid rgba(114, 196, 131, 0.35);
+    }
+
+    .policy-card {
+      background: var(--walnut-surface);
+      border: 1px solid var(--walnut-border);
+      border-radius: 20px;
+      padding: 30px 28px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38);
+      margin-bottom: 24px;
+    }
+
+    .policy-card[hidden] {
+      display: none;
+    }
+
+    .policy-header {
+      border-bottom: 1px solid rgba(82, 60, 47, 0.75);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+    }
+
+    .policy-header h2 {
+      margin: 0 0 6px;
+      font-size: 1.5rem;
+      color: var(--brass-light);
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted-wood);
+    }
+
+    h3 {
+      margin: 26px 0 8px;
+      font-size: 1.08rem;
+      color: var(--brass-gold);
+      letter-spacing: 0.01em;
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--warm-sand);
+    }
+
+    ul {
+      margin: 6px 0 14px;
+      padding-left: 20px;
+      color: var(--warm-sand);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--parchment);
+    }
+
+    .highlight-box {
+      background: var(--board-cavity);
+      border-left: 3px solid var(--brass-gold);
+      border-radius: 0 12px 12px 0;
+      padding: 14px 16px;
+      margin: 16px 0;
+      color: var(--parchment);
+      font-size: 0.96rem;
+    }
+
+    .contact-box {
+      background: var(--walnut-elevated);
+      border: 1px solid var(--walnut-border);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-top: 12px;
+    }
+
+    .contact-box a {
+      color: var(--brass-light);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      font-weight: 600;
+    }
+
+    .replace-note {
+      display: inline-block;
+      margin-left: 6px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--walnut-deep);
+      background: var(--brass-gold);
+      padding: 2px 8px;
+      border-radius: 999px;
+      vertical-align: middle;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.86rem;
+      color: var(--muted-wood);
+      margin-top: 12px;
+    }
+
+    @media (max-width: 560px) {
+      .container {
+        padding: 20px 14px 44px;
+      }
+
+      header.hero,
+      .policy-card {
+        padding: 22px 18px;
+      }
+
+      .brand-title {
+        font-size: 1.35rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111111;
+      }
+
+      header.hero,
+      .policy-card {
+        background: #ffffff;
+        border: 1px solid #cccccc;
+        box-shadow: none;
+      }
+
+      .lang-toggle {
+        display: none;
+      }
+
+      .policy-card[hidden] {
+        display: block;
+      }
+
+      h2, h3, p, li, strong, .meta {
+        color: #111111;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <div class="emblem" aria-hidden="true">
+            <span class="tile tile-red"></span>
+            <span class="tile tile-cedar"></span>
+            <span class="tile tile-teal"></span>
+            <span class="tile tile-birch"></span>
+          </div>
+          <div>
+            <h1 class="brand-title">Klotski</h1>
+            <p class="brand-sub">Cristian Alvarez &middot; <code>com.cristianalvarez.klotski</code></p>
+          </div>
+        </div>
+
+        <nav class="lang-toggle" aria-label="Selector de idioma / Language selector">
+          <button type="button" class="lang-btn" id="btn-es" data-lang="es" aria-pressed="true">Español</button>
+          <button type="button" class="lang-btn" id="btn-en" data-lang="en" aria-pressed="false">English</button>
+        </nav>
+      </div>
+
+      <div class="summary-badges" aria-label="Resumen de privacidad / Privacy summary">
+        <span class="badge">✓ 0 datos recopilados / 0 data collected</span>
+        <span class="badge">✓ 100% sin conexión / 100% offline</span>
+        <span class="badge">✓ Sin anuncios ni rastreo / No ads or tracking</span>
+      </div>
+    </header>
+
+    <!-- ===================== SPANISH SECTION ===================== -->
+    <article class="policy-card" id="policy-es" lang="es">
+      <div class="policy-header">
+        <h2>Política de Privacidad</h2>
+        <p class="meta">Última actualización: 1 de diciembre de 2026 &middot; Aplicación: Klotski (<code>com.cristianalvarez.klotski</code>)</p>
+      </div>
+
+      <div class="highlight-box">
+        <strong>En resumen:</strong> Klotski está diseñado con privacidad absoluta. La aplicación funciona <strong>100% sin conexión</strong>, <strong>no recopila, no almacena en servidores externos ni comparte ningún dato personal</strong>, y <strong>no incluye publicidad ni rastreadores de terceros</strong>.
+      </div>
+
+      <h3>1. Responsable de la aplicación</h3>
+      <p>
+        Esta Política de Privacidad aplica a la aplicación móvil <strong>Klotski</strong>
+        (identificador de paquete <code>com.cristianalvarez.klotski</code>), desarrollada y publicada por
+        <strong>Cristian Alvarez</strong>.
+      </p>
+
+      <h3>2. Datos que recopilamos</h3>
+      <p>
+        <strong>Ninguno.</strong> Klotski no recopila, transmite ni procesa datos personales ni datos de uso. En concreto, la aplicación:
+      </p>
+      <ul>
+        <li>No solicita cuentas de usuario, correo electrónico, nombre ni registro.</li>
+        <li>No recopila identificadores del dispositivo, dirección IP, ubicación ni estadísticas de uso.</li>
+        <li>No envía informes automáticos de errores ni telemetría a servidores externos.</li>
+      </ul>
+
+      <h3>3. SDKs de terceros, analítica y publicidad</h3>
+      <p>
+        Klotski <strong>no integra ningún SDK de terceros</strong> de publicidad, analítica, atribución o redes sociales. La aplicación no muestra anuncios ni contiene compras dentro de la aplicación.
+      </p>
+
+      <h3>4. Funcionamiento 100% sin conexión y permisos</h3>
+      <p>
+        Klotski es un juego completamente sin conexión. La aplicación <strong>no solicita permiso de acceso a Internet</strong> (<code>INTERNET</code>) ni permisos sensibles del dispositivo (como ubicación, cámara, micrófono, contactos o almacenamiento externo).
+      </p>
+
+      <h3>5. Almacenamiento local en tu dispositivo</h3>
+      <p>
+        Tu progreso del juego (mejor cantidad de movimientos por nivel y último nivel jugado) y tus preferencias (activación o desactivación de la respuesta háptica) se guardan <strong>únicamente de forma local en tu dispositivo</strong> mediante el almacenamiento privado de Android (<code>SharedPreferences</code>).
+      </p>
+      <p>
+        El desarrollador nunca tiene acceso a esta información. Si tienes activada la copia de seguridad automática de Android (<em>Android Auto Backup</em>), el sistema operativo puede respaldar estos datos locales en tu propia cuenta de Google bajo los términos de privacidad de Google. Puedes eliminar todos los datos locales en cualquier momento borrando los datos de la aplicación desde los ajustes de Android o desinstalándola.
+      </p>
+
+      <h3>6. Privacidad de menores</h3>
+      <p>
+        Klotski es un juego de lógica apto para todo público. Debido a que la aplicación no recopila ningún tipo de dato personal ni se conecta a Internet, no recaba información de menores de edad ni de ningún otro usuario.
+      </p>
+
+      <h3>7. Cambios en esta política</h3>
+      <p>
+        Si en futuras versiones cambiara alguna práctica relacionada con la privacidad, esta página se actualizará antes de publicar dichos cambios, reflejando la nueva fecha de actualización en la parte superior.
+      </p>
+
+      <h3>8. Contacto</h3>
+      <p>Si tienes preguntas o comentarios sobre esta Política de Privacidad, puedes escribir al desarrollador:</p>
+      <div class="contact-box">
+        <p style="margin: 0 0 4px;"><strong>Desarrollador:</strong> Cristian Alvarez</p>
+        <p style="margin: 0;">
+          <strong>Correo de contacto:</strong>
+          <a href="mailto:cristianaalvarez@gmail.com">cristianaalvarez@gmail.com</a>
+        </p>
+      </div>
+    </article>
+
+    <!-- ===================== ENGLISH SECTION ===================== -->
+    <article class="policy-card" id="policy-en" lang="en">
+      <div class="policy-header">
+        <h2>Privacy Policy</h2>
+        <p class="meta">Last updated: December 1, 2026 &middot; App: Klotski (<code>com.cristianalvarez.klotski</code>)</p>
+      </div>
+
+      <div class="highlight-box">
+        <strong>In short:</strong> Klotski is built with privacy first. The app works <strong>100% offline</strong>, <strong>collects, transmits, and shares zero personal data</strong>, and contains <strong>no advertisements or third-party trackers</strong>.
+      </div>
+
+      <h3>1. Developer &amp; Scope</h3>
+      <p>
+        This Privacy Policy applies to the mobile application <strong>Klotski</strong>
+        (package identifier <code>com.cristianalvarez.klotski</code>), developed and published by
+        <strong>Cristian Alvarez</strong>.
+      </p>
+
+      <h3>2. Data We Collect</h3>
+      <p>
+        <strong>None.</strong> Klotski does not collect, transmit, or process any personal data or usage data. Specifically, the app:
+      </p>
+      <ul>
+        <li>Does not require user accounts, registration, names, or email addresses.</li>
+        <li>Does not collect device identifiers, IP addresses, location data, or usage analytics.</li>
+        <li>Does not send crash logs or telemetry to external servers.</li>
+      </ul>
+
+      <h3>3. Third-Party SDKs, Analytics &amp; Advertising</h3>
+      <p>
+        Klotski integrates <strong>zero third-party SDKs</strong> for advertising, analytics, attribution, or social tracking. The app contains no ads and no in-app purchases.
+      </p>
+
+      <h3>4. 100% Offline Operation &amp; Permissions</h3>
+      <p>
+        Klotski is an offline-only puzzle game. The app <strong>does not request the Internet permission</strong> (<code>INTERNET</code>) and does not request sensitive device permissions (such as location, camera, microphone, contacts, or external storage).
+      </p>
+
+      <h3>5. Local On-Device Storage</h3>
+      <p>
+        Your game progress (best move count per level and last played level) and settings (haptic feedback preference) are stored <strong>exclusively on your device</strong> using Android's private local storage (<code>SharedPreferences</code>).
+      </p>
+      <p>
+        The developer never has access to this data. If Android Auto Backup is enabled in your device settings, Android may back up these local preferences to your own Google account under Google's privacy terms. You can delete all local data at any time by clearing the app's storage in Android settings or uninstalling the app.
+      </p>
+
+      <h3>6. Children's Privacy</h3>
+      <p>
+        Klotski is a family-friendly logic puzzle game. Because the app collects zero data of any kind and never connects to the Internet, it does not collect personal information from children or any other users.
+      </p>
+
+      <h3>7. Changes to This Policy</h3>
+      <p>
+        If any privacy-related behavior ever changes in a future update, this page will be updated prior to release with a revised "Last updated" date at the top.
+      </p>
+
+      <h3>8. Contact</h3>
+      <p>If you have any questions about this Privacy Policy, you can contact the developer:</p>
+      <div class="contact-box">
+        <p style="margin: 0 0 4px;"><strong>Developer:</strong> Cristian Alvarez</p>
+        <p style="margin: 0;">
+          <strong>Contact email:</strong>
+          <a href="mailto:cristianaalvarez@gmail.com">cristianaalvarez@gmail.com</a>
+        </p>
+      </div>
+    </article>
+
+    <footer>
+      &copy; 2026 Cristian Alvarez &middot; Klotski (<code>com.cristianalvarez.klotski</code>)
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btnEs = document.getElementById("btn-es");
+      const btnEn = document.getElementById("btn-en");
+      const cardEs = document.getElementById("policy-es");
+      const cardEn = document.getElementById("policy-en");
+
+      function setLanguage(lang) {
+        const isEn = lang === "en";
+        cardEs.hidden = isEn;
+        cardEn.hidden = !isEn;
+        btnEs.setAttribute("aria-pressed", String(!isEn));
+        btnEn.setAttribute("aria-pressed", String(isEn));
+        document.documentElement.lang = isEn ? "en" : "es";
+      }
+
+      btnEs.addEventListener("click", function () {
+        setLanguage("es");
+      });
+
+      btnEn.addEventListener("click", function () {
+        setLanguage("en");
+      });
+
+      const params = new URLSearchParams(window.location.search);
+      const initialLang =
+        params.get("lang") === "en" || window.location.hash === "#en" ? "en" : "es";
+      setLanguage(initialLang);
+    })();
+  </script>
+</body>
+</html>
